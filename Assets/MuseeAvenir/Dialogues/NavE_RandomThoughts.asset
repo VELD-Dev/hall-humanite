@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b8f6b3de2d0950a981b874048152e5b, type: 3}
+  m_Name: NavE_RandomThoughts
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  speakerName:
+    french: Nav-E
+    english: 
+  voice: {fileID: 0}
+  charactersPerSecond: 32
+  lines:
+  - text:
+      french: "H\xE9, \xE9cout\xE9 !"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: <wave>Woah je cosinuse !</wave>
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "<shake>Ce mus\xE9e est si sombre</shake>"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Ca manque un peu de <rainbow>coleur</rainbow> dans ce mus\xE9e! Les humains manquent vraiment de go\xFBt. (ou de moyens)"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Si l'avenir est dans un mus\xE9e, on est dans le pass\xE9 l\xE0 ?"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "167... 168... <shake>Oh zut</shake>... je crois que j'ai compt\xE9 deux fois la m\xEAme tuile..."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Navigatrice Experte ! Oui, je navigue parfaitement entre les bonnes id\xE9es !"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0

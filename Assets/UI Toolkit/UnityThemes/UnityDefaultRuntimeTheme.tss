@@ -1,0 +1,6 @@
+@import url("unity-theme://default");
+
+/* Project-wide default font for every runtime panel using this theme. */
+:root {
+    -unity-font-definition: url("project://database/Assets/MuseeAvenir/Fonts/PressStart2P-Regular.ttf");
+}

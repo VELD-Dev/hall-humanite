@@ -1,0 +1,35 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/MuseeAvenir/UI/DialogueBox.uss?fileID=7433441132597879392&amp;guid=f7674f10734f66111a251a0176c40e9e&amp;type=3#DialogueBox"/>
+    <ui:VisualElement name="dialogue-root" picking-mode="Ignore" class="dialogue-root">
+        <ui:VisualElement name="dialogue-box" picking-mode="Ignore" class="dialogue-box">
+            <ui:Label name="speaker" picking-mode="Ignore" class="dialogue-speaker"/>
+            <ui:Label name="body" picking-mode="Ignore" class="dialogue-body"/>
+            <ui:VisualElement name="continue" picking-mode="Ignore" class="dialogue-continue"/>
+        </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="interact-prompt" class="interact-prompt interact-prompt--hidden" picking-mode="Ignore">
+        <ui:VisualElement name="interact-key" class="interact-key" picking-mode="Ignore">
+            <ui:VisualElement name="interact-key-fill" class="interact-key-fill" picking-mode="Ignore" />
+            <ui:Label name="interact-key-label" class="interact-key-label" picking-mode="Ignore" />
+            <ui:VisualElement name="interact-key-icon" class="interact-key-icon" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:Label name="interact-text" class="interact-text" picking-mode="Ignore" />
+    </ui:VisualElement>
+    <ui:VisualElement name="rec-timer" class="rec-timer rec--hidden" picking-mode="Ignore">
+        <ui:VisualElement name="rec-dot" class="rec-dot" picking-mode="Ignore" />
+        <ui:Label name="rec-timer-text" class="rec-timer-text" picking-mode="Ignore" />
+    </ui:VisualElement>
+    <ui:VisualElement name="rec-hint" class="rec-hint rec--hidden" picking-mode="Ignore">
+        <ui:Label name="rec-hint-before" class="rec-hint-text" picking-mode="Ignore" />
+        <ui:VisualElement name="rec-key" class="rec-key" picking-mode="Ignore">
+            <ui:Label name="rec-key-label" class="rec-key-label" picking-mode="Ignore" />
+            <ui:VisualElement name="rec-key-icon" class="rec-key-icon" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:Label name="rec-hint-after" class="rec-hint-text" picking-mode="Ignore" />
+    </ui:VisualElement>
+    <ui:VisualElement name="companion-menu" class="companion-menu companion-menu--hidden" picking-mode="Ignore">
+        <ui:Label name="companion-menu-title" class="companion-menu-title" picking-mode="Ignore" />
+        <ui:VisualElement name="companion-menu-items" class="companion-menu-items" picking-mode="Ignore" />
+        <ui:Label name="companion-menu-hint" class="companion-menu-hint" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b8f6b3de2d0950a981b874048152e5b, type: 3}
+  m_Name: PostPuzzle
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  speakerName:
+    french: 
+    english: 
+  voice: {fileID: 0}
+  charactersPerSecond: 32
+  lines:
+  - text:
+      french: "Ce que tu viens de vivre est une exp\xE9rience d'intrication quantique, mais comme j'y connais rien je vais pas m'\xE9taler."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Et ce que tu vois devant toi est un R\xE9acteur \xE0 Fusion nucl\xE9aire, invent\xE9 vers <color=\"orange\">2041</color>"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0

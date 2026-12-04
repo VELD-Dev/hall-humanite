@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="Bubble.uss" />
+    <ui:VisualElement name="bubble-root" picking-mode="Ignore" class="bubble-root">
+        <ui:VisualElement name="bubble" picking-mode="Ignore" class="bubble bubble--hidden">
+            <ui:Label name="bubble-text" picking-mode="Ignore" class="bubble-text" />
+            <ui:VisualElement name="bubble-tail" picking-mode="Ignore" class="bubble-tail" />
+            <ui:VisualElement name="bubble-dots" picking-mode="Ignore" class="bubble-dots">
+                <ui:VisualElement picking-mode="Ignore" class="bubble-dot bubble-dot--big" />
+                <ui:VisualElement picking-mode="Ignore" class="bubble-dot bubble-dot--small" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

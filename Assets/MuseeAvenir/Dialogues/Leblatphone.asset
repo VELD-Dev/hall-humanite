@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b8f6b3de2d0950a981b874048152e5b, type: 3}
+  m_Name: Leblatphone
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  speakerName:
+    french: 
+    english: 
+  voice: {fileID: 0}
+  charactersPerSecond: 32
+  lines:
+  - text:
+      french: "Le <color=\"orange\">Leblatphone</color> a \xE9t\xE9 invent\xE9 en <color=\"orange\">2006</color> et a re\xE7u le <color=\"orange\">Prix du Pr\xE9sident de la R\xE9publique</color> au concours <color=\"orange\">L\xE9pine</color>. "
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Il a \xE9t\xE9 mis au point par <color=\"orange\">Fabrice Leblat</color> et a n\xE9cessit\xE9 pas moins de <color=\"orange\">13 ans</color> de recherche."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: Cet appareil permet aux <color="orange">personnes muettes de parler</color> <sub>(par proxy)</sub>
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "<i>(gr\xE2ce \xE0 cet appareil, cette chaise a par exemple recouvr\xE9 la parole)</i>"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0

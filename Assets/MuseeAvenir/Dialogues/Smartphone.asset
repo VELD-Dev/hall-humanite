@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b8f6b3de2d0950a981b874048152e5b, type: 3}
+  m_Name: Smartphone
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  speakerName:
+    french: 
+    english: 
+  voice: {fileID: 0}
+  charactersPerSecond: 32
+  lines:
+  - text:
+      french: Le <color="orang">Smartphone</color> moderne, mis au point par <color="orange">Apple</color> en <color="orange">2006</color>.
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Il a d\xE9mocratis\xE9 les <color=\"orange\">\xE9crans tactiles</color>, ce qui a par la suite permi l'invention d'<color=\"orange\">\xE9crans pseudo-holographiques</color>."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "<i>Nav-E, tu ne serais pas l\xE0 sans \xE7a</i>"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0

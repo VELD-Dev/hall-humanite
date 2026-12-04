@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b8f6b3de2d0950a981b874048152e5b, type: 3}
+  m_Name: ReacteurFusion
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  speakerName:
+    french: 
+    english: 
+  voice: {fileID: 0}
+  charactersPerSecond: 32
+  lines:
+  - text:
+      french: "Le premier <color=\"orange\">r\xE9acteur \xE0 fusion nucl\xE9aire</color> est le projet <color=\"orange\">ITER</color>, mit en service en <color=\"orange\">2041</color>"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Il s'agit en r\xE9alit\xE9 l\xE0 d'un soleil miniature. La temp\xE9rature monte jusqu'\xE0 <wave><color=\"orange\">15 millions de \xB0C</color></wave>"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Avec un peu d'imagination, on voit bien que cette masse rouge est un tokamak de r\xE9acteur nucl\xE9aire... Non ?"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0

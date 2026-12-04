@@ -1,0 +1,93 @@
+/* ---------------------------------------------------------------------------
+   World-space speech and thought bubbles (WorldBubble, WorldBubble.uxml).
+   The panel's pivot is its bottom centre, placed over the speaker; the root's
+   bottom padding leaves room for the tail and the thought dots.
+   --------------------------------------------------------------------------- */
+
+.bubble-root {
+    align-items: center;
+    padding-bottom: 26px;
+}
+
+.bubble {
+    min-width: 140px;
+    max-width: 460px;
+    padding: 12px 18px;
+    background-color: rgb(255, 255, 255);
+    border-width: 3px;
+    border-color: rgb(0, 0, 0);
+    border-radius: 16px;
+}
+
+.bubble--hidden {
+    display: none;
+}
+
+.bubble-text {
+    font-size: 18px;
+    white-space: normal;
+    color: rgb(0, 0, 0);
+}
+
+/* speech: a little pointer under the bubble */
+.bubble-tail {
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    width: 16px;
+    height: 16px;
+    margin-left: -8px;
+    background-color: rgb(255, 255, 255);
+    border-right-width: 3px;
+    border-bottom-width: 3px;
+    border-color: rgb(0, 0, 0);
+    rotate: 45deg;
+}
+
+/* thought: two trailing dots instead of the pointer */
+.bubble-dots {
+    display: none;
+    position: absolute;
+    left: 50%;
+    top: 100%;
+}
+
+.bubble-dot {
+    background-color: rgb(236, 240, 255);
+    border-width: 3px;
+    border-color: rgb(0, 0, 0);
+}
+
+.bubble-dot--big {
+    width: 16px;
+    height: 16px;
+    margin-top: 4px;
+    margin-left: -12px;
+    border-radius: 8px;
+}
+
+.bubble-dot--small {
+    width: 10px;
+    height: 10px;
+    margin-top: 3px;
+    margin-left: -2px;
+    border-radius: 5px;
+}
+
+.bubble--thought {
+    background-color: rgb(236, 240, 255);
+    border-radius: 30px;
+}
+
+.bubble--thought .bubble-text {
+    -unity-font-style: italic;
+    color: rgb(50, 55, 90);
+}
+
+.bubble--thought .bubble-tail {
+    display: none;
+}
+
+.bubble--thought .bubble-dots {
+    display: flex;
+}

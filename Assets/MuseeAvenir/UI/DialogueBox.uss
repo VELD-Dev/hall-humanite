@@ -1,0 +1,282 @@
+/* Dialogue box: translucent black, rounded, blurring the scene behind it, pinned to the bottom. */
+
+.dialogue-root {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    justify-content: flex-end;
+    padding: 0 80px 56px 80px;
+}
+
+/* DialogueView toggles this class to show and hide the box. */
+.dialogue-root--hidden {
+    display: none;
+}
+
+.dialogue-box {
+    min-height: 150px;
+    padding: 18px 28px 28px 28px;
+    /* 85% applies to the background only, so the text stays fully opaque */
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 18px;
+    /* blurs what is behind the box */
+    backdrop-filter: blur(8px);
+}
+
+.dialogue-speaker {
+    margin-bottom: 6px;
+    font-size: 24px;
+    /* the pixel font has no bold: a synthesized one smears the pixels */
+    white-space: normal;
+    color: rgb(255, 230, 120);
+}
+
+.dialogue-body {
+    font-size: 22px;
+    white-space: normal;
+    color: rgb(255, 255, 255);
+}
+
+/* A small diamond rather than a glyph, so it does not depend on the font. */
+.dialogue-continue {
+    position: absolute;
+    right: 22px;
+    bottom: 18px;
+    width: 12px;
+    height: 12px;
+    background-color: rgb(255, 255, 255);
+    rotate: 45deg;
+}
+
+.dialogue-continue--hidden {
+    display: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Interact prompt. InteractPromptView shows it while something is in focus;
+   the key badge fills from the left while the (hold) button is held.
+   --------------------------------------------------------------------------- */
+
+.interact-prompt {
+    position: absolute;
+    left: 50%;
+    top: 62%;
+    translate: -50% 0;
+    flex-direction: row;
+    align-items: center;
+    padding: 10px 16px;
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+}
+
+.interact-prompt--hidden {
+    display: none;
+}
+
+.interact-key {
+    min-width: 36px;
+    height: 36px;
+    margin-right: 12px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(60, 60, 70);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* "Triangle" and other long names: a wider pill instead of a square key */
+.interact-key--wide {
+    padding: 0 10px;
+}
+
+.interact-key-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    background-color: rgb(255, 230, 120);
+}
+
+.interact-key-label {
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+}
+
+.interact-text {
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+}
+
+/* With a sprite: no badge behind it, the text fallback hidden, and the hold
+   progress shown as a thin bar under the button instead of a full fill. */
+.interact-key-icon {
+    display: none;
+}
+
+.interact-key--icon {
+    min-width: 0;
+    height: auto;
+    padding: 0 0 6px 0;
+    background-color: rgba(0, 0, 0, 0);
+    overflow: visible;
+}
+
+.interact-key--icon .interact-key-icon {
+    display: flex;
+}
+
+.interact-key--icon .interact-key-label {
+    display: none;
+}
+
+.interact-key--icon .interact-key-fill {
+    top: auto;
+    height: 3px;
+    border-radius: 2px;
+}
+
+
+/* ---------------------------------------------------------------------------
+   Recording HUD. RecordingHudView shows it while a clone take is recorded:
+   the countdown at the top, the "press [key] to stop" hint at the bottom.
+   --------------------------------------------------------------------------- */
+
+.rec--hidden {
+    display: none;
+}
+
+.rec-timer {
+    position: absolute;
+    left: 50%;
+    top: 24px;
+    translate: -50% 0;
+    flex-direction: row;
+    align-items: center;
+    padding: 10px 18px;
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+}
+
+.rec-dot {
+    width: 14px;
+    height: 14px;
+    margin-right: 12px;
+    border-radius: 7px;
+    background-color: rgb(230, 50, 50);
+}
+
+.rec-timer-text {
+    font-size: 24px;
+    min-width: 96px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+}
+
+.rec-timer--urgent .rec-timer-text {
+    color: rgb(255, 80, 80);
+}
+
+.rec-hint {
+    position: absolute;
+    left: 50%;
+    bottom: 24px;
+    translate: -50% 0;
+    flex-direction: row;
+    align-items: center;
+    padding: 8px 14px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+}
+
+.rec-hint-text {
+    font-size: 12px;
+    color: rgb(220, 220, 220);
+}
+
+.rec-key {
+    min-width: 28px;
+    height: 28px;
+    margin: 0 10px;
+    padding: 0 6px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(60, 60, 70);
+    border-radius: 6px;
+}
+
+.rec-key-label {
+    font-size: 12px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+}
+
+.rec-key-icon {
+    display: none;
+}
+
+.rec-key--icon {
+    min-width: 0;
+    height: auto;
+    padding: 0;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.rec-key--icon .rec-key-icon {
+    display: flex;
+}
+
+.rec-key--icon .rec-key-label {
+    display: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Companion menu (CompanionMenuView), opened with the TalkToCompanion button.
+   --------------------------------------------------------------------------- */
+
+.companion-menu {
+    position: absolute;
+    right: 6%;
+    top: 50%;
+    translate: 0 -50%;
+    min-width: 340px;
+    padding: 18px 20px;
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 18px;
+    backdrop-filter: blur(8px);
+}
+
+.companion-menu--hidden {
+    display: none;
+}
+
+.companion-menu-title {
+    font-size: 18px;
+    color: rgb(255, 230, 120);
+    margin-bottom: 12px;
+}
+
+.companion-menu-item {
+    font-size: 14px;
+    color: rgb(220, 220, 220);
+    padding: 8px 12px;
+    margin-bottom: 4px;
+    border-radius: 8px;
+    white-space: normal;
+}
+
+.companion-menu-item--selected {
+    background-color: rgb(255, 230, 120);
+    color: rgb(0, 0, 0);
+}
+
+.companion-menu-hint {
+    font-size: 10px;
+    color: rgb(160, 160, 160);
+    margin-top: 10px;
+}

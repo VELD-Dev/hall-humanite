@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b8f6b3de2d0950a981b874048152e5b, type: 3}
+  m_Name: Intro
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  speakerName:
+    french: Navette
+    english: 
+  voice: {fileID: 0}
+  charactersPerSecond: 32
+  lines:
+  - text:
+      french: "Oh, tu t'es r\xE9veill\xE9 !"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "On dirait que \xE7a fait longtemps que tu dors..."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: Ah oui.
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 32
+    revealsSpeakerName: 0
+  - text:
+      french: Alors.
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "En fait, on est en 2046 l\xE0."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Il s'est pass\xE9 un tas de choses pas jolies en 20 ans, tu imagines pas tout ce que les humains on cr\xE9\xE9, c'est incroyable !"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "O\xF9 sont-ils ?"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Aucune id\xE9e ! Je sais seulement que ceux qui ont construit cet endroit n'ont vraiment pas eu le temps de le terminer !"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Au fait ! Je suis la Navigatrice Experte du Hall de l'Humanit\xE9, mais tu peux m'appeler Nav-E !"
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 1
+  - text:
+      french: "Pour \xEAtre honn\xEAte, je d\xE9couvre l'endroit en m\xEAme temps que toi, j'ai attendu que tu te r\xE9veilles car j'avais trop peur de m'aventurer la bas..."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 1
+  - text:
+      french: "en fait il fait trop noir au fond de la pi\xE8ce, et j'ai peur du noir... J'me demande o\xF9 on peut allumer la lumi\xE8re..."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 1

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6b8f6b3de2d0950a981b874048152e5b, type: 3}
+  m_Name: SagittariusSign
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  speakerName:
+    french: 
+    english: 
+  voice: {fileID: 0}
+  charactersPerSecond: 32
+  lines:
+  - text:
+      french: "<color=\"orange\">Sagittarius A*</color>, le trou noir supermassif au centre de notre galaxie, a vu son existence \xEAtre d\xE9montr\xE9e en <color=\"orange\">2020</color>, m\xEAme si son existence \xE9tait devin\xE9e bien avant."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Cette d\xE9monstration a \xE9t\xE9 apport\xE9e par <color=\"orange\">Reinhard Genzel</color> et <color=\"orange\">Andra M. Ghez</color>. "
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: Il a une masse d'approximativement <color="orange">4 millions de masses solaires</color>, soit <color="orange"><8x10<sup>33</sup></color>
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: "Sa <color=\"orange\">premi\xE8re photographie</color> directe a \xE9t\xE9 r\xE9alis\xE9e en <color=\"orange\">2022</color> par le r\xE9seau d'observatoires radios du r\xE9seau <color=\"orange\">Event Horizon Telescope</color>."
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
+  - text:
+      french: (Vue artistique. Par <color=#FFC0CB>Esztora Kun-Moreau</color>)
+      english: 
+    voice: {fileID: 0}
+    charactersPerSecond: 0
+    revealsSpeakerName: 0
